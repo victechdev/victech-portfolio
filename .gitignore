@@ -1,0 +1,15 @@
+# Private settings
+includes/settings.php
+*.env
+
+# CV with personal details
+assets/resume.pdf
+
+# Made automatically by the site
+assets/images/thumbs/
+
+# Never publish
+*.zip
+*.sql
+*.log
+error_log
